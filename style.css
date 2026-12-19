@@ -1,6 +1,7 @@
 
 /* =========================================
    CRICKETNEXA - COMPLETE WEBSITE STYLES
+   Homepage, Live Scores, Pricing & Forms
 ========================================= */
 
 
@@ -112,7 +113,7 @@ button {
 .main-nav {
     display: flex;
     align-items: center;
-    gap: 22px;
+    gap: 18px;
 }
 
 .main-nav a {
@@ -524,7 +525,70 @@ button {
 
 
 /* =========================================
-   7. MATCH CENTRE
+   7. LIVE CRICKET SCORE WIDGET
+========================================= */
+
+.live-score-widget-card {
+    width: 100%;
+    padding: 30px;
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    background: #ffffff;
+    box-shadow: var(--shadow);
+}
+
+.live-score-heading {
+    margin-bottom: 22px;
+}
+
+.live-score-heading h3 {
+    margin-top: 8px;
+    color: var(--dark);
+    font-size: 23px;
+}
+
+.live-score-heading p {
+    margin-top: 6px;
+    color: var(--muted);
+    font-size: 12px;
+    line-height: 1.8;
+}
+
+.live-score-widget-frame {
+    width: 100%;
+    min-height: 320px;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    overflow-x: auto;
+    overflow-y: visible;
+    background: #ffffff;
+    border-radius: 8px;
+}
+
+.live-score-widget-frame iframe {
+    max-width: 100%;
+    border: none;
+}
+
+.live-score-widget-frame > div {
+    max-width: 100%;
+}
+
+.live-score-widget-frame table {
+    max-width: 100%;
+}
+
+.live-score-attribution {
+    margin-top: 15px;
+    color: var(--muted);
+    font-size: 10px;
+    text-align: center;
+}
+
+
+/* =========================================
+   8. MATCH CENTRE INFORMATION
 ========================================= */
 
 .match-placeholder {
@@ -599,7 +663,7 @@ button {
 
 
 /* =========================================
-   8. DISCOVER AND SEARCH
+   9. DISCOVER AND SEARCH
 ========================================= */
 
 .discover-section {
@@ -675,7 +739,7 @@ button {
 
 
 /* =========================================
-   9. CONTENT CARDS
+   10. CONTENT CARDS
 ========================================= */
 
 .content-grid {
@@ -831,7 +895,7 @@ button {
 
 
 /* =========================================
-   10. TOURNAMENT LISTINGS
+   11. TOURNAMENT LISTINGS
 ========================================= */
 
 .tournament-section {
@@ -907,7 +971,7 @@ button {
 
 
 /* =========================================
-   11. PRICING PACKAGES
+   12. PRICING PACKAGES
 ========================================= */
 
 .pricing-section {
@@ -1069,7 +1133,7 @@ button {
 
 
 /* =========================================
-   12. ORGANIZER SECTION
+   13. ORGANIZER SECTION
 ========================================= */
 
 .organizer-section {
@@ -1162,7 +1226,7 @@ button {
 
 
 /* =========================================
-   13. GOOGLE FORM INTEGRATION
+   14. GOOGLE FORM INTEGRATION
 ========================================= */
 
 .organizer-form-box {
@@ -1204,7 +1268,7 @@ button {
 }
 
 
-/* Older organizer checklist styles */
+/* Optional checklist button styles */
 
 .copy-checklist {
     width: 100%;
@@ -1221,7 +1285,7 @@ button {
 
 
 /* =========================================
-   14. ABOUT SECTION
+   15. ABOUT SECTION
 ========================================= */
 
 .about-section {
@@ -1243,7 +1307,7 @@ button {
 
 
 /* =========================================
-   15. FOOTER
+   16. FOOTER
 ========================================= */
 
 .site-footer {
@@ -1307,21 +1371,21 @@ button {
 
 
 /* =========================================
-   16. TABLET RESPONSIVE DESIGN
+   17. TABLET RESPONSIVE DESIGN
 ========================================= */
 
 @media (max-width: 1100px) {
 
     .main-nav {
-        gap: 13px;
+        gap: 10px;
     }
 
     .main-nav a {
-        font-size: 11px;
+        font-size: 10px;
     }
 
     .header-inner {
-        gap: 15px;
+        gap: 12px;
     }
 
 }
@@ -1353,7 +1417,7 @@ button {
 
 
 /* =========================================
-   17. MOBILE RESPONSIVE DESIGN
+   18. MOBILE RESPONSIVE DESIGN
 ========================================= */
 
 @media (max-width: 680px) {
@@ -1487,6 +1551,22 @@ button {
 
     .section-heading h2 {
         font-size: 29px;
+    }
+
+
+    /* LIVE SCORES */
+
+    .live-score-widget-card {
+        padding: 15px;
+    }
+
+    .live-score-heading h3 {
+        font-size: 19px;
+    }
+
+    .live-score-widget-frame {
+        min-height: 280px;
+        justify-content: flex-start;
     }
 
 
@@ -1652,7 +1732,7 @@ button {
 
 
 /* =========================================
-   18. SMALL MOBILE SCREENS
+   19. SMALL MOBILE SCREENS
 ========================================= */
 
 @media (max-width: 380px) {
