@@ -50,11 +50,26 @@
             overflow-x: auto;
         }
 
+        .live-score-widget-frame .cpl-widget {
+            width: 100%;
+            max-width: 600px;
+            min-width: 300px;
+        }
+
         .live-score-attribution {
             margin-top: 15px;
             color: #718078;
             font-size: 10px;
             text-align: center;
+        }
+
+        .live-score-attribution a {
+            color: #245c43;
+            text-decoration: none;
+        }
+
+        .live-score-attribution a:hover {
+            text-decoration: underline;
         }
 
         @media (max-width: 600px) {
@@ -77,7 +92,6 @@
 </head>
 
 <body>
-
 
     <!-- =========================
          HEADER
@@ -127,7 +141,6 @@
 
 
     <main>
-
 
         <!-- =========================
              HERO SECTION
@@ -329,7 +342,7 @@
                 </div>
 
 
-                <!-- LIVE SCORE WIDGET -->
+                <!-- UPDATED LIVE SCORE WIDGET -->
 
                 <div class="live-score-widget-card">
 
@@ -349,17 +362,34 @@
                     </div>
 
 
-                    <!-- CricketData Widget -->
+                    <!-- CRICKET PULSE LIVE WIDGET -->
 
                     <div class="live-score-widget-frame">
 
-                        <script src="https://cdorgapi.b-cdn.net/widgets/matchlist.js"></script>
+                        <div
+                            class="cpl-widget"
+                            data-limit="5"
+                            data-theme="dark">
+                        </div>
 
                     </div>
 
 
+                    <!-- WIDGET ATTRIBUTION -->
+
                     <p class="live-score-attribution">
-                        Cricket score information provided by CricketData.
+
+                        Live cricket scores by
+
+                        <a
+                            href="https://cricketpulse.live/"
+                            target="_blank"
+                            rel="noopener noreferrer">
+
+                            Cricket Pulse Live
+
+                        </a>.
+
                     </p>
 
                 </div>
@@ -1197,7 +1227,15 @@
     </footer>
 
 
-    <!-- JAVASCRIPT -->
+    <!-- CRICKET PULSE LIVE WIDGET SCRIPT -->
+
+    <script
+        async
+        src="https://cricketpulse.live/embed.js">
+    </script>
+
+
+    <!-- WEBSITE JAVASCRIPT -->
 
     <script src="script.js"></script>
 
