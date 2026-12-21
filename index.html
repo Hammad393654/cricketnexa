@@ -72,6 +72,143 @@
             text-decoration: underline;
         }
 
+        /* FIXTURES AND RESULTS */
+
+        .fixtures-section {
+            background: #f7f9f6;
+        }
+
+        .fixtures-layout {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 25px;
+            margin-top: 35px;
+        }
+
+        .fixtures-card {
+            padding: 25px;
+            background: #ffffff;
+            border: 1px solid #e4eae5;
+            border-radius: 14px;
+            box-shadow: 0 10px 30px rgba(15, 37, 28, 0.05);
+        }
+
+        .fixtures-card-heading {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 12px;
+            margin-bottom: 20px;
+        }
+
+        .fixtures-card-heading h3 {
+            color: #10251e;
+            font-size: 20px;
+        }
+
+        .fixture-badge {
+            padding: 7px 10px;
+            border-radius: 20px;
+            font-size: 10px;
+            font-weight: 700;
+            letter-spacing: 0.5px;
+        }
+
+        .upcoming-badge {
+            color: #245c43;
+            background: #e4f2e8;
+        }
+
+        .result-badge {
+            color: #76551c;
+            background: #f8efd9;
+        }
+
+        .fixture-item {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            padding: 18px 0;
+            border-top: 1px solid #edf0ed;
+        }
+
+        .fixture-date {
+            width: 53px;
+            min-width: 53px;
+            height: 57px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            background: #e8f2e9;
+            border-radius: 9px;
+            color: #245c43;
+        }
+
+        .fixture-date strong {
+            font-size: 20px;
+            line-height: 1.2;
+        }
+
+        .fixture-date span {
+            margin-top: 3px;
+            font-size: 10px;
+            font-weight: 700;
+        }
+
+        .result-date {
+            background: #f8f0df;
+            color: #89651e;
+        }
+
+        .fixture-details {
+            flex: 1;
+            min-width: 0;
+        }
+
+        .fixture-details h4 {
+            color: #10251e;
+            font-size: 14px;
+            margin-bottom: 5px;
+        }
+
+        .fixture-details p {
+            color: #59675f;
+            font-size: 12px;
+            margin-bottom: 4px;
+        }
+
+        .fixture-details small {
+            color: #89948d;
+            font-size: 11px;
+        }
+
+        .fixture-status {
+            color: #64746a;
+            font-size: 10px;
+            font-weight: 700;
+            text-align: right;
+        }
+
+        .fixture-source {
+            display: inline-block;
+            margin-top: 5px;
+            color: #245c43;
+            font-size: 10px;
+            text-decoration: none;
+        }
+
+        .fixture-source:hover {
+            text-decoration: underline;
+        }
+
+        .fixtures-disclaimer {
+            margin-top: 18px;
+            color: #78857c;
+            font-size: 11px;
+            text-align: center;
+        }
+
         @media (max-width: 600px) {
 
             .live-score-widget-card {
@@ -86,6 +223,26 @@
                 justify-content: flex-start;
             }
 
+            .fixtures-layout {
+                grid-template-columns: 1fr;
+                gap: 18px;
+            }
+
+            .fixtures-card {
+                padding: 18px;
+            }
+
+            .fixtures-card-heading h3 {
+                font-size: 17px;
+            }
+
+            .fixture-item {
+                gap: 10px;
+            }
+
+            .fixture-status {
+                font-size: 9px;
+            }
         }
     </style>
 
@@ -93,9 +250,7 @@
 
 <body>
 
-    <!-- =========================
-         HEADER
-    ========================== -->
+    <!-- HEADER -->
 
     <header class="site-header">
 
@@ -120,13 +275,10 @@
             <nav class="main-nav" id="mainNav">
 
                 <a href="#home">Home</a>
-
                 <a href="#match-centre">Scores</a>
-
                 <a href="#discover">News & Guides</a>
-
+                <a href="#fixtures">Fixtures</a>
                 <a href="#tournaments">Tournaments</a>
-
                 <a href="#packages">Packages</a>
 
                 <a href="#organizers" class="nav-cta">
@@ -142,9 +294,7 @@
 
     <main>
 
-        <!-- =========================
-             HERO SECTION
-        ========================== -->
+        <!-- HERO SECTION -->
 
         <section class="hero" id="home">
 
@@ -189,12 +339,9 @@
                 </div>
 
 
-                <!-- HERO FEATURE CARD -->
-
                 <div class="hero-visual">
 
                     <div class="visual-decoration decoration-one"></div>
-
                     <div class="visual-decoration decoration-two"></div>
 
                     <div class="feature-card">
@@ -242,9 +389,7 @@
         </section>
 
 
-        <!-- =========================
-             QUICK LINKS
-        ========================== -->
+        <!-- QUICK LINKS -->
 
         <section class="quick-links">
 
@@ -310,9 +455,7 @@
         </section>
 
 
-        <!-- =========================
-             LIVE CRICKET MATCH CENTRE
-        ========================== -->
+        <!-- LIVE CRICKET MATCH CENTRE -->
 
         <section class="section" id="match-centre">
 
@@ -342,8 +485,6 @@
                 </div>
 
 
-                <!-- UPDATED LIVE SCORE WIDGET -->
-
                 <div class="live-score-widget-card">
 
                     <div class="live-score-heading">
@@ -362,8 +503,6 @@
                     </div>
 
 
-                    <!-- CRICKET PULSE LIVE WIDGET -->
-
                     <div class="live-score-widget-frame">
 
                         <div
@@ -374,8 +513,6 @@
 
                     </div>
 
-
-                    <!-- WIDGET ATTRIBUTION -->
 
                     <p class="live-score-attribution">
 
@@ -406,9 +543,297 @@
         </section>
 
 
-        <!-- =========================
-             DISCOVER CRICKET
-        ========================== -->
+        <!-- FIXTURES & RESULTS -->
+
+        <section class="section fixtures-section" id="fixtures">
+
+            <div class="container">
+
+                <div class="section-heading">
+
+                    <div>
+
+                        <span class="section-kicker">
+                            MATCH SCHEDULE
+                        </span>
+
+                        <h2>Fixtures & Results</h2>
+
+                        <p>
+                            Explore upcoming cricket matches and recent results.
+                        </p>
+
+                    </div>
+
+                    <span class="section-label">
+                        MATCH UPDATES
+                    </span>
+
+                </div>
+
+
+                <div class="fixtures-layout">
+
+
+                    <!-- UPCOMING FIXTURES -->
+
+                    <div class="fixtures-card">
+
+                        <div class="fixtures-card-heading">
+
+                            <h3>Upcoming Fixtures</h3>
+
+                            <span class="fixture-badge upcoming-badge">
+                                UPCOMING
+                            </span>
+
+                        </div>
+
+
+                        <!-- MATCH 1 -->
+
+                        <div class="fixture-item">
+
+                            <div class="fixture-date">
+                                <strong>22</strong>
+                                <span>DEC</span>
+                            </div>
+
+                            <div class="fixture-details">
+
+                                <h4>South Africa Women vs India Women</h4>
+
+                                <p>3rd ODI | 5:00 PM PKT</p>
+
+                                <small>Venue: Mangaung Oval, Bloemfontein</small>
+
+                                <br>
+
+                                <a class="fixture-source"
+                                   href="https://www.bcci.tv/series/international/6f7fdffb-d472-4cd7-9fc4-a2e3e77d07d0/icc-women-s-championship-1851"
+                                   target="_blank"
+                                   rel="noopener noreferrer">
+                                    Source: BCCI
+                                </a>
+
+                            </div>
+
+                            <span class="fixture-status">
+                                UPCOMING
+                            </span>
+
+                        </div>
+
+
+                        <!-- MATCH 2 -->
+
+                        <div class="fixture-item">
+
+                            <div class="fixture-date">
+                                <strong>22</strong>
+                                <span>DEC</span>
+                            </div>
+
+                            <div class="fixture-details">
+
+                                <h4>India vs Sri Lanka</h4>
+
+                                <p>1st T20I | 1:00 PM PKT</p>
+
+                                <small>Venue: Niranjan Shah Stadium, Rajkot</small>
+
+                                <br>
+
+                                <a class="fixture-source"
+                                   href="https://www.bcci.tv/series/international/6f7fdffb-d472-4cd7-9fc4-a2e3e77d07d0/icc-women-s-championship-1851"
+                                   target="_blank"
+                                   rel="noopener noreferrer">
+                                    Source: BCCI
+                                </a>
+
+                            </div>
+
+                            <span class="fixture-status">
+                                UPCOMING
+                            </span>
+
+                        </div>
+
+
+                        <!-- MATCH 3 -->
+
+                        <div class="fixture-item">
+
+                            <div class="fixture-date">
+                                <strong>24</strong>
+                                <span>DEC</span>
+                            </div>
+
+                            <div class="fixture-details">
+
+                                <h4>India vs Sri Lanka</h4>
+
+                                <p>2nd T20I | 1:00 PM PKT</p>
+
+                                <small>Venue: Barabati Stadium, Cuttack</small>
+
+                                <br>
+
+                                <a class="fixture-source"
+                                   href="https://www.bcci.tv/series/international/6f7fdffb-d472-4cd7-9fc4-a2e3e77d07d0/icc-women-s-championship-1851"
+                                   target="_blank"
+                                   rel="noopener noreferrer">
+                                    Source: BCCI
+                                </a>
+
+                            </div>
+
+                            <span class="fixture-status">
+                                UPCOMING
+                            </span>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- RECENT RESULTS -->
+
+                    <div class="fixtures-card">
+
+                        <div class="fixtures-card-heading">
+
+                            <h3>Recent Results</h3>
+
+                            <span class="fixture-badge result-badge">
+                                RESULTS
+                            </span>
+
+                        </div>
+
+
+                        <!-- RESULT 1 -->
+
+                        <div class="fixture-item">
+
+                            <div class="fixture-date result-date">
+                                <strong>20</strong>
+                                <span>DEC</span>
+                            </div>
+
+                            <div class="fixture-details">
+
+                                <h4>Australia Women vs Sri Lanka Women</h4>
+
+                                <p>Australia Women: 332/5 | Sri Lanka Women: 281/9</p>
+
+                                <small>Australia Women won by 51 runs | 3rd ODI</small>
+
+                                <br>
+
+                                <a class="fixture-source"
+                                   href="https://www.indiatoday.in/live-score/completed-match?redirect="
+                                   target="_blank"
+                                   rel="noopener noreferrer">
+                                    Source: India Today
+                                </a>
+
+                            </div>
+
+                            <span class="fixture-status">
+                                COMPLETED
+                            </span>
+
+                        </div>
+
+
+                        <!-- RESULT 2 -->
+
+                        <div class="fixture-item">
+
+                            <div class="fixture-date result-date">
+                                <strong>19</strong>
+                                <span>DEC</span>
+                            </div>
+
+                            <div class="fixture-details">
+
+                                <h4>India vs Sri Lanka</h4>
+
+                                <p>India: 314/1 | Sri Lanka: 311/5</p>
+
+                                <small>India won by 9 wickets | 3rd ODI</small>
+
+                                <br>
+
+                                <a class="fixture-source"
+                                   href="https://www.reuters.com/sports/cricket/gill-kohli-tons-seal-indias-odi-series-win-over-sri-lanka-2026-12-19/"
+                                   target="_blank"
+                                   rel="noopener noreferrer">
+                                    Source: Reuters
+                                </a>
+
+                            </div>
+
+                            <span class="fixture-status">
+                                COMPLETED
+                            </span>
+
+                        </div>
+
+
+                        <!-- RESULT 3 -->
+
+                        <div class="fixture-item">
+
+                            <div class="fixture-date result-date">
+                                <strong>19</strong>
+                                <span>DEC</span>
+                            </div>
+
+                            <div class="fixture-details">
+
+                                <h4>India Women vs South Africa Women</h4>
+
+                                <p>India Women: 366/5 | South Africa Women: 236</p>
+
+                                <small>India Women won by 130 runs | 2nd ODI</small>
+
+                                <br>
+
+                                <a class="fixture-source"
+                                   href="https://timesofindia.indiatimes.com/sports/cricket/news/ind-w-vs-sa-w-2nd-odi-harmanpreet-kaur-sayali-satghare-star-as-india-crush-south-africa-by-130-runs-seal-series/articleshow/136888067.cms"
+                                   target="_blank"
+                                   rel="noopener noreferrer">
+                                    Source: Times of India
+                                </a>
+
+                            </div>
+
+                            <span class="fixture-status">
+                                COMPLETED
+                            </span>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <p class="fixtures-disclaimer">
+                    Fixtures and results are manually updated using
+                    published cricket schedules and match reports.
+                    Match timings are shown in Pakistan Standard Time (PKT).
+                    Schedules may change; please verify before the match.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- DISCOVER CRICKET -->
 
         <section class="section discover-section" id="discover">
 
@@ -433,8 +858,6 @@
                 </div>
 
 
-                <!-- SEARCH -->
-
                 <div class="search-area">
 
                     <div class="search-box">
@@ -456,8 +879,6 @@
 
                 </div>
 
-
-                <!-- CATEGORY FILTERS -->
 
                 <div class="filter-row" aria-label="Filter content">
 
@@ -484,12 +905,8 @@
                 </div>
 
 
-                <!-- CONTENT CARDS -->
-
                 <div class="content-grid" id="contentGrid">
 
-
-                    <!-- CARD 1 -->
 
                     <article class="content-card discover-card"
                              data-category="guide">
@@ -528,8 +945,6 @@
                     </article>
 
 
-                    <!-- CARD 2 -->
-
                     <article class="content-card discover-card"
                              data-category="guide">
 
@@ -566,8 +981,6 @@
 
                     </article>
 
-
-                    <!-- CARD 3 -->
 
                     <article class="content-card discover-card"
                              data-category="news">
@@ -606,8 +1019,6 @@
                     </article>
 
 
-                    <!-- CARD 4 -->
-
                     <article class="content-card discover-card"
                              data-category="guide">
 
@@ -645,8 +1056,6 @@
                     </article>
 
 
-                    <!-- CARD 5 -->
-
                     <article class="content-card discover-card"
                              data-category="news">
 
@@ -683,8 +1092,6 @@
 
                     </article>
 
-
-                    <!-- CARD 6 -->
 
                     <article class="content-card discover-card"
                              data-category="tournament">
@@ -741,9 +1148,7 @@
         </section>
 
 
-        <!-- =========================
-             TOURNAMENT LISTINGS
-        ========================== -->
+        <!-- TOURNAMENT LISTINGS -->
 
         <section class="section tournament-section"
                  id="tournaments">
@@ -845,9 +1250,7 @@
         </section>
 
 
-        <!-- =========================
-             PRICING PACKAGES
-        ========================== -->
+        <!-- PRICING PACKAGES -->
 
         <section class="section pricing-section" id="packages">
 
@@ -880,8 +1283,6 @@
                 <div class="pricing-grid">
 
 
-                    <!-- FREE PACKAGE -->
-
                     <article class="price-card">
 
                         <span class="price-label">BASIC</span>
@@ -902,11 +1303,8 @@
                         <ul class="price-features">
 
                             <li>Basic tournament information</li>
-
                             <li>City and tournament format</li>
-
                             <li>Event date details</li>
-
                             <li>Submission review</li>
 
                         </ul>
@@ -917,8 +1315,6 @@
 
                     </article>
 
-
-                    <!-- STARTER PACKAGE -->
 
                     <article class="price-card">
 
@@ -940,13 +1336,9 @@
                         <ul class="price-features">
 
                             <li>Dedicated tournament page</li>
-
                             <li>Tournament name and format</li>
-
                             <li>Venue and event dates</li>
-
                             <li>Organizer contact information</li>
-
                             <li>Publication after review</li>
 
                         </ul>
@@ -957,8 +1349,6 @@
 
                     </article>
 
-
-                    <!-- PREMIUM PACKAGE -->
 
                     <article class="price-card featured-price">
 
@@ -984,13 +1374,9 @@
                         <ul class="price-features">
 
                             <li>Everything in Starter</li>
-
                             <li>Up to 10 fixture/result entries</li>
-
                             <li>Manual information updates</li>
-
                             <li>7-day featured placement</li>
-
                             <li>Publication after review</li>
 
                         </ul>
@@ -1026,17 +1412,12 @@
         </section>
 
 
-        <!-- =========================
-             ORGANIZER SECTION
-             GOOGLE FORM INTEGRATED
-        ========================== -->
+        <!-- ORGANIZER SECTION -->
 
         <section class="organizer-section" id="organizers">
 
             <div class="container organizer-layout">
 
-
-                <!-- LEFT SIDE -->
 
                 <div>
 
@@ -1059,17 +1440,13 @@
                     <div class="organizer-points">
 
                         <span>✓ Tournament promotion</span>
-
                         <span>✓ Team and event information</span>
-
                         <span>✓ Results and fixture coverage</span>
 
                     </div>
 
                 </div>
 
-
-                <!-- RIGHT SIDE: GOOGLE FORM -->
 
                 <div class="organizer-box organizer-form-box">
 
@@ -1115,9 +1492,7 @@
         </section>
 
 
-        <!-- =========================
-             ABOUT SECTION
-        ========================== -->
+        <!-- ABOUT SECTION -->
 
         <section class="section about-section" id="about">
 
@@ -1148,16 +1523,12 @@
     </main>
 
 
-    <!-- =========================
-         FOOTER
-    ========================== -->
+    <!-- FOOTER -->
 
     <footer class="site-footer">
 
         <div class="container footer-main">
 
-
-            <!-- FOOTER BRAND -->
 
             <div class="footer-brand-area">
 
@@ -1179,18 +1550,14 @@
             </div>
 
 
-            <!-- FOOTER LINKS -->
-
             <div class="footer-links">
 
                 <h4>Explore</h4>
 
                 <a href="#match-centre">Match Centre</a>
-
                 <a href="#discover">News & Guides</a>
-
+                <a href="#fixtures">Fixtures & Results</a>
                 <a href="#tournaments">Tournaments</a>
-
                 <a href="#packages">Promotion Packages</a>
 
             </div>
@@ -1201,17 +1568,13 @@
                 <h4>CricketNexa</h4>
 
                 <a href="#about">About Us</a>
-
                 <a href="#organizers">For Organizers</a>
-
                 <a href="#home">Back to Top ↑</a>
 
             </div>
 
         </div>
 
-
-        <!-- FOOTER BOTTOM -->
 
         <div class="container footer-bottom">
 
